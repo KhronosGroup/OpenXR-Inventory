@@ -48,6 +48,8 @@
                 "XR_EXT_palm_pose",
                 "XR_EXT_samsung_odyssey_controller",
                 "XR_EXT_spatial_anchor",
+                "XR_EXT_spatial_container",
+                "XR_EXT_spatial_container_self_rendering",
                 "XR_EXT_spatial_entity",
                 "XR_EXT_spatial_marker_tracking",
                 "XR_EXT_spatial_persistence",
@@ -79,7 +81,9 @@
                 "XR_MSFT_hand_interaction",
                 "XR_MNDX_egl_enable",
                 "XR_VALVE_analog_threshold",
-                "XR_VALVE_frame_controller_interaction"
+                "XR_VALVE_frame_controller_interaction",
+                "XR_VARJO_quad_views",
+                "XR_VARJO_foveated_rendering"
             ]
         },
         {
@@ -87,15 +91,25 @@
             "abbreviation": "Vendors",
             "notes": "Optional plugin exposing vendor extensions and additional export configurations.",
             "extensions": [
+                "XR_ANDROID_device_anchor_persistence",
                 "XR_ANDROID_depth_texture",
+                "XR_ANDROID_enumerate_system_extension_properties",
                 "XR_ANDROID_eye_tracking",
                 "XR_ANDROID_face_tracking",
+                "XR_ANDROID_geospatial",
+                "XR_ANDROID_global_passthrough_dimming",
+                "XR_ANDROID_google_cloud_auth",
                 "XR_ANDROID_light_estimation",
+                "XR_ANDROID_mouse_interaction",
                 "XR_ANDROID_passthrough_camera_state",
                 "XR_ANDROID_performance_metrics",
+                "XR_ANDROID_raycast",
                 "XR_ANDROID_recommended_resolution",
                 "XR_ANDROID_scene_meshing",
+                "XR_ANDROID_trackables",
+                "XR_ANDROID_trackables_object",
                 "XR_ANDROID_unbounded_reference_space",
+                "XR_ANDROID_viewport_feathering",
                 "XR_FB_android_surface_swapchain_create",
                 "XR_FB_body_tracking",
                 "XR_FB_color_space",
@@ -124,7 +138,10 @@
                 "XR_HTC_facial_tracking",
                 "XR_HTC_passthrough",
                 "XR_META_automatic_layer_filter",
+                "XR_META_body_tracking_calibration",
+                "XR_META_body_tracking_fidelity",
                 "XR_META_body_tracking_full_body",
+                "XR_META_boundary_visibility",
                 "XR_META_colocation_discovery",
                 "XR_META_environment_depth",
                 "XR_META_headset_id",
@@ -165,6 +182,14 @@
                 },
                 {
                     "view_configuration": "XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO",
+                    "environment_blend_modes": [
+                        "OPAQUE",
+                        "ADDITIVE",
+                        "ALPHA_BLEND"
+                    ]
+                },
+                {
+                    "view_configuration": "XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO_WITH_FOVEATED_INSET",
                     "environment_blend_modes": [
                         "OPAQUE",
                         "ADDITIVE",
